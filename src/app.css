@@ -1,0 +1,60 @@
+:root {
+  --capri-blue: #1b5583;
+  --capri-hover: #154367;
+  --capri-light: #e8f1f8;
+  --white: #ffffff;
+  --bg-soft: #f4f7f9;
+}
+
+body {
+  background-color: var(--bg-soft);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bubbly Card Style */
+.card {
+  border-radius: 24px;
+  border: none;
+  box-shadow: 0 15px 35px rgba(27, 85, 131, 0.08);
+  background: var(--white);
+  transition: transform 0.3s ease;
+}
+
+/* Smooth Inputs */
+input.form-control {
+  border-radius: 15px;
+  border: 2px solid #eee;
+  padding: 12px 20px;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+  box-shadow: 0 0 0 4px rgba(27, 85, 131, 0.15);
+  border-color: var(--capri-blue);
+  outline: none;
+}
+
+/* Animations */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+}
+
+/* Custom Scrollbar for a fancy feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--capri-blue);
+  border-radius: 10px;
+}
